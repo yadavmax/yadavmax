@@ -1,53 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:7c3aed,100:0d1117&height=220&section=header&text=Hi%20%F0%9F%91%8B%20I'm%20Max%20Yadav&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Hacker%20%7C%20Developer%20%7C%20Tech%20Enthusiast&descSize=18&descAlignY=55&descAlign=50" width="100%"/>
-
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=100&lines=%F0%9F%94%97+Exploring+the+Digital+World;%F0%9F%9A80+Always+Learning+New+Things;%F0%9F%92%BB+Building+%26+Breaking+Stuff)
-
-</div>
-
----
-
-### <img src="https://media.giphy.com/media/VgCDAZcWdGh5jJcQaO/giphy.gif" width="30"> About Me
-
-```python
-class MaxYadav:
-    def __init__(self):
-        self.name = "Max Yadav"
-        self.role = "Hacker & Developer"
-        self.location = "India"
-        self.os = "Kali Linux"
-        self.languages = ["Python", "JavaScript", "Bash"]
-        self.interests = ["Cybersecurity", "Hacking", "Automation", "Networking"]
-        self.editor = "VS Code"
-        self.motto = "Hack the Planet"
-        
-    def say_hi(self):
-        return "Thanks for visiting my profile! Let's connect 🚀"
-```
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00ff41,100:0d1117&height=220&section=header&text=Hi%20%F0%9F%91%8B%20I'm%20Max%20Yadav&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Hacker%20%7C%20Developer%20%7C%20Tech%20Enthusiast&descSize=18&descAlignY=55&descAlign=50" width="100%"/>
 
 <br/>
 
----
-
-### <img src="https://media.giphy.com/media/WpL5XnHxxCI1pzlWNE/giphy.gif" width="35"> Tech Stack
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Kali](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
+[![Profile Views](https://komarev.com/ghpvc/?username=yadavmax&label=Profile%20views&color=00ff41&style=flat-square&labelColor=0d1117&borderRadius=8)](https://github.com/yadavmax)
 
 </div>
 
@@ -55,26 +12,24 @@ class MaxYadav:
 
 ---
 
-### <img src="https://media.giphy.com/media/iY8CRB9xydLXkbtZ5R/giphy.gif" width="30"> GitHub Stats
+### 📊 GitHub Stats
 
 <div align="center">
 
 <a href="https://github.com/yadavmax">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=yadavmax&show_icons=true&theme=radical&hide_border=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yadavmax&layout=compact&theme=radical&hide_border=true" />
+  <img src="https://github-stats-extended.vercel.app/api?username=yadavmax&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00ff41&icon_color=00ff41&text_color=c9d1d9&include_all_commits=true&count_private=true" width="48%" />
+</a>
+<a href="https://github.com/yadavmax">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=yadavmax&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00ff41&text_color=c9d1d9&langs_count=8" width="48%" />
 </a>
 
 </div>
 
 <br/>
 
----
-
-### <img src="https://media.giphy.com/media/l4FGI2HnlKMvUPlLi/giphy.gif" width="30"> Trophies
-
 <div align="center">
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=yadavmax&theme=radical&no-frame=true&no-bg=true&column=7)](https://github.com/ryo-ma/github-profile-trophy)
+[![GitHub Streak](https://streak-stats.demolab.com?user=yadavmax&theme=github-dark&hide_border=true&background=0d1117&stroke=00ff41&ring=00ff41&fire=00ff41&currStreakLabel=00ff41&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=555555)](https://git.io/streak-stats)
 
 </div>
 
@@ -82,11 +37,15 @@ class MaxYadav:
 
 ---
 
-### <img src="https://media.giphy.com/media/13HgwGs0i2P4iL/giphy.gif" width="30"> Activity Graph
+### 👤 About Me
 
 <div align="center">
 
-[![Max's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=yadavmax&theme=redical&hide_border=true&area=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+Hacker and developer who loves breaking and building things. I write **Python, JavaScript, Bash** and spend most of my time on **Linux** terminals.
+
+I like making tools — Telegram bots, automation scripts, network scanners. If it saves time or does something cool, I'm probably building it.
+
+Not a fan of fancy frameworks when a simple script gets the job done.
 
 </div>
 
@@ -94,12 +53,37 @@ class MaxYadav:
 
 ---
 
-### <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="25"> Find Me Here
+### 💻 Languages
+
+![](https://skillicons.dev/icons?i=python,js,bash,html,css,nodejs&theme=dark)
+
+### Tools
+
+![](https://skillicons.dev/icons?i=docker,git,linux,kali,vscode,firebase&theme=dark)
+
+### Infrastructure
+
+![](https://skillicons.dev/icons?i=nginx,mysql,cloudflare&theme=dark)
+
+<br>
+
+![](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+
+---
+
+### 📈 Activity
+
+[![Max's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=yadavmax&theme=green&hide_border=true&area=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+
+---
+
+### 🏆 Trophies
 
 <div align="center">
 
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/yadavmax)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yadavmax)
+[![trophy](https://github-profile-trophy.vercel.app/?username=yadavmax&theme=github-dark&no-frame=true&no-bg=true&column=7)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
 
@@ -109,10 +93,10 @@ class MaxYadav:
 
 <div align="center">
 
-![Visitors](https://api.visitorbadge.io/api/visitors?path=yadavmax%2Fyadavmax&countColor=%237C3AED&style=for-the-badge)
+![Visitors](https://api.visitorbadge.io/api/visitors?path=yadavmax%2Fyadavmax&countColor=%2300ff41&style=for-the-badge)
 
 **"The only way to do great work is to love what you do."** — *Steve Jobs*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:7c3aed,100:0d1117&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00ff41,100:0d1117&height=120&section=footer" width="100%"/>
 
 </div>

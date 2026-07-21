@@ -164,7 +164,7 @@ I'm open to collaborating on:
 </a>
 <br><br>
 
-<a href="https://t.me/yadavmax">
+<a href="https://t.me/YSFOH">
   <img src="https://img.shields.io/badge/Telegram-yadavmax-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
 </a>
 
